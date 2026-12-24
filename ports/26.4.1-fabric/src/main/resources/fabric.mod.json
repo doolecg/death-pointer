@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "deathpointer",
+  "version": "${version}",
+  "name": "Death Pointer",
+  "description": "Marks the spot where you died and shows how far away it is, so you can get your items back.",
+  "authors": ["doolecg"],
+  "license": "MIT",
+  "icon": "deathpointer_icon.png",
+  "environment": "client",
+  "mixins": ["deathpointer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}

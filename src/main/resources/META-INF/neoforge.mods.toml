@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="deathpointer"
+version="${version}"
+displayName="Death Pointer"
+authors="doolecg"
+iconFile="deathpointer_icon.png"
+description='''Marks the spot where you died and shows how far away it is, so you can get your items back.'''
+
+[[mixins]]
+config="deathpointer.mixins.json"
+
+[[dependencies.deathpointer]]
+    modId="minecraft"
+    type="required"
+    versionRange="[${minecraft_version}]"
+    ordering="NONE"
+    side="CLIENT"
