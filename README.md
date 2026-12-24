@@ -1,16 +1,30 @@
-# Death Pointer
+<h1 align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/death-pointer"><img src="media/banner.png" alt="Death Pointer"></a></h1>
 
-When you die, a small skull appears on your screen over the place it happened, with the distance to it. Follow it back to your items. It goes away when you get there.
+<p align="center">A skull on your screen marks the spot where you died, so you can get your items back.</p>
 
-- A skull on the HUD over the spot where you died, visible through walls and terrain. Hidden with F1.
-- The distance in blocks underneath, e.g. `41m`.
-- If the spot is beside or behind you, the skull slides to the edge of the screen on the side you need to turn to.
-- The coordinates are also written in your own chat. Nobody else sees them.
-- Goes away when you get within 5 blocks, or moves when you die again somewhere else. For the first 3 seconds after a death it stays, however close you are.
-- Hidden while you are in a different dimension, and back when you return.
-- Works on any server, and in singleplayer. Client-side only: no other mods needed, nothing needed on the server.
+<p align="center">
+<a href="https://www.curseforge.com/minecraft/mc-mods/death-pointer"><img src="https://img.shields.io/curseforge/dt/1850101?style=flat-square&label=downloads&labelColor=0f1113&color=FF5555" alt="Downloads on CurseForge"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/death-pointer/files"><img src="https://img.shields.io/badge/Minecraft-26.4.1-FF5555?style=flat-square&labelColor=0f1113" alt="Minecraft 26.4.1"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FF5555?style=flat-square&labelColor=0f1113" alt="MIT licence"></a>
+</p>
 
-This source builds the NeoForge and Fabric jars for Minecraft 26.4.1.
+## What you get
+
+- A skull over the spot, visible through walls and terrain, with the distance in blocks underneath.
+- It works on any server, and in singleplayer.
+- It goes away when you get within 5 blocks, or moves if you die again somewhere else. For the first 3 seconds after a death it stays, however close you are.
+- It hides while you are in another dimension, and with F1.
+
+<table>
+<tr>
+<td width="50%"><img src="media/edge.png" alt="The skull at the edge of the screen"></td>
+<td width="50%"><img src="media/chat.png" alt="Coordinates in chat"></td>
+</tr>
+<tr>
+<td>Spot behind you? The skull slides to the side you need to turn to.</td>
+<td>The coordinates go in your own chat. Nobody else sees them.</td>
+</tr>
+</table>
 
 ## Good to know
 
@@ -31,6 +45,21 @@ Edit `config/deathpointer.json`, then restart the game. A value the mod cannot u
 | `clearDistance` | `5` | How close, in blocks (1 to 64), you must get for the skull to go away. |
 | `expireMinutes` | `0` | Remove the skull after this many minutes (up to 1440). `0` keeps it until you reach it. |
 
+## Download
+
+Get it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/death-pointer/files). It is client-side only: put it in your own `mods` folder. No other mods are needed.
+
+| Minecraft | Fabric | NeoForge | Forge |
+| --- | :---: | :---: | :---: |
+| 26.4.1 | Yes | Yes | |
+| 26.4 | Yes | Yes | |
+| 26.3 | Yes | Yes | Yes |
+| 26.2 | Yes | Yes | Yes |
+| 26.1.2 | Yes | Yes | Yes |
+| 1.21.1 | Yes | Yes | Yes |
+
+This repository holds the source of the 26.4.1 jars, version 1.0.0.
+
 ## Building
 
 Needs JDK 25. The Minecraft and NeoForge versions are set in `gradle.properties`.
@@ -39,3 +68,7 @@ Needs JDK 25. The Minecraft and NeoForge versions are set in `gradle.properties`
     ./gradlew -p ports/26.4.1-fabric build
 
 The first command builds the NeoForge jar into `build/libs`, the second the Fabric jar into `ports/26.4.1-fabric/build/libs`. Both use the code in `src/main`.
+
+## Licence
+
+[MIT](LICENSE). Use it in any modpack.
